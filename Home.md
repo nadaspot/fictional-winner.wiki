@@ -1,0 +1,4 @@
+Welcome to the fictional-winner wiki!
+khnkjgxbssssssssssssssssssssssssssssssssssssssssxzmbx
+sc;djikbdnc mxzcjhiuswehn# djneslkjdncoic;lsdckp;osjdecpoeskdx
+## jrfyherldhjgdefklukireguuyfidsmberfugemfdiywsihfdbhggfriuuenkkgerriwyike4
